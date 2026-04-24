@@ -1,3 +1,6 @@
+Ekemen Çengel
+22080410024
+
 # İşitSen
 
 İşitSen, işitme engelli bireyler için geliştirilen bir Flutter mobil uygulamasıdır. Uygulama, çevredeki konuşmaları gerçek zamanlı olarak metne dönüştürür, belirli kelime ve hitapları algıladığında titreşimle uyarı verir ve tüm veriyi mümkün olduğunca cihaz üzerinde tutar.
