@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pandoc isitme_engelli_proje_raporu.docx -o /tmp/rapor.md)",
+      "Read(//tmp/**)",
+      "Bash(where pandoc *)",
+      "Bash(where python *)",
+      "Bash(where python3 *)",
+      "Bash(python -c \"import docx\")",
+      "Bash(python -m pip install python-docx)",
+      "Bash(python -c ' *)",
+      "Bash(flutter analyze *)",
+      "Bash(flutter build *)"
+    ]
+  }
+}
